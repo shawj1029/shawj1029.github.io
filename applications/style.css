@@ -184,7 +184,7 @@ p { margin: 0 0 14px; }
 .note { color: var(--muted); }
 
 .sc { font-variant: small-caps; }
-.sym { font-family: "STIX Two Text", "Times New Roman", serif; }
+main h2 .sym, main h3 .sym { font-family: "STIX Two Text", "Times New Roman", serif; }
 
 footer {
   font-size: 13px;
